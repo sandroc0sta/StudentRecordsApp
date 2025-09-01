@@ -1,0 +1,7 @@
+ID: 1
+Name: Sandro
+Age: 17
+Minor
+Grade: 7
+Failed
+
